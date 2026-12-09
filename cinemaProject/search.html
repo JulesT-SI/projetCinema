@@ -32,9 +32,9 @@
     <!-- Formulaire de recherche -->
     <section class="search-panel">
       <div class="container">
-        <form action="search.html" method="get" role="search">
+        <form action="search.html" method="get" role="search" id="nameForm">
           <div class="search-bar">
-            <input type="search" name="q" value="Guardians" placeholder="Titre du film, acteur, réalisateur…" aria-label="Rechercher un film">
+            <input type="search" name="q" value="" placeholder="Titre du film" aria-label="Rechercher un film" id="input">
             <button type="submit" class="btn">Rechercher</button>
           </div>
 
@@ -44,6 +44,17 @@
 
   </main>
 
+  <section class="sectionfilmsrecherchés">
+    <div class="container">
+      <div class="section-head">
+        <h2>Resultats</h2>
+      </div>
+
+      <div class="movie-grid" id="resultats">
+
+      </div>
+    </div>
+  </section>
   <footer class="site-footer">
     <div class="container">
       <span class="logo">Ciné<span>Noir</span></span>
@@ -52,4 +63,5 @@
   </footer>
 
 </body>
+<script src="search.js"></script>
 </html>
