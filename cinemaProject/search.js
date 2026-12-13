@@ -24,7 +24,7 @@ async function getMovieData(filmNom) {
 
 
     try {
-        prom = await fetch(`http://www.omdbapi.com/?i=tt3896198&apikey=974daf07&s=${filmNom}`)
+        prom = await fetch(`http://www.omdbapi.com/?apikey=974daf07&s=${filmNom}`)
         const data = await prom.json()
         if (!data) {
             console.log("No results found")
